@@ -1,7 +1,7 @@
 import urllib.request, json, time, threading, os
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
-TELEGRAM_TOKEN = ""
+TELEGRAM_TOKEN = " "
 GEMINI_KEY = ""
 
 MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3-flash", "gemini-3.5-flash"]
